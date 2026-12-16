@@ -315,7 +315,7 @@ All scores in the visualizer are illustrative, at a toy scale (6 blocks of 4 tok
 
 ## 14. Recorded presentation
 
-**[Watch the presentation](https://ahussein9817.github.io/minimax-sparse-attention/recording.mp4)**. The slides are also [available here](https://ahussein9817.github.io/minimax-sparse-attention/presentation.html), or locally at `presentation.html`.
+**[Watch the presentation](https://ahussein9817.github.io/minimax-sparse-attention/recording.mp4)**. The slides are also [available here](https://ahussein9817.github.io/minimax-sparse-attention/presentation.html).
 
 ---
 
