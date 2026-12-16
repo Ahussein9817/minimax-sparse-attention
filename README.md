@@ -6,7 +6,7 @@ This repository teaches the paper **[MiniMax Sparse Attention](https://arxiv.org
 
 - **[Interactive visualizer](https://ahussein9817.github.io/minimax-sparse-attention/)**
 - **[Slides](https://ahussein9817.github.io/minimax-sparse-attention/presentation.html)**
-- **Recorded presentation** (video link coming)
+- **[Recorded presentation](https://ahussein9817.github.io/minimax-sparse-attention/recording.mp4)** (15 min)
 
 *Final project for DS 6340 Generative AI Models, Vanderbilt University. An educational explanation; not affiliated with MiniMax.*
 
@@ -287,7 +287,7 @@ My assessment of where this method does and does not make sense:
 
 ## 12. Interactive walkthrough
 
-**[Open the visualizer](https://ahussein9817.github.io/minimax-sparse-attention/)**, or download this repository and double-click `docs/index.html`. There is nothing to install.
+**[Open the visualizer](https://ahussein9817.github.io/minimax-sparse-attention/)**, or download this repository and double-click `index.html`. There is nothing to install.
 
 | Tab | What to do | What you should take away |
 |---|---|---|
@@ -315,7 +315,7 @@ All scores in the visualizer are illustrative, at a toy scale (6 blocks of 4 tok
 
 ## 14. Recorded presentation
 
-The recorded presentation link is coming. The slides are also [available here](https://ahussein9817.github.io/minimax-sparse-attention/presentation.html), or locally at `docs/presentation.html`.
+**[Watch the presentation](https://ahussein9817.github.io/minimax-sparse-attention/recording.mp4)**. The slides are also [available here](https://ahussein9817.github.io/minimax-sparse-attention/presentation.html), or locally at `presentation.html`.
 
 ---
 
